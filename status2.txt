@@ -1,0 +1,17 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   foto.jpeg
+	new file:   index.html
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.gitignore
+
+Erklärung:
+Im Vergleich zu status1 ist index.html nicht mehr untracked, sondern
+steht unter "Changes to be committed". Die Datei ist jetzt in der
+Staging Area und wird beim nächsten Commit gespeichert. Nur .gitignore
+ist noch untracked, weil ich sie nicht hinzugefügt habe.
